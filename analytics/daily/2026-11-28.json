@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-28",
+  "fetchedAt": "2026-12-01T02:16:02.248Z",
+  "ga4": {
+    "sessions": 7,
+    "users": 7,
+    "pageviews": 7,
+    "topPages": [
+      {
+        "page": "/",
+        "pageviews": 7
+      }
+    ],
+    "sources": [
+      {
+        "channel": "Direct",
+        "sessions": 7
+      }
+    ],
+    "affiliateClicks": 0,
+    "affiliateClickPages": []
+  },
+  "gsc": {
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 21.5,
+    "topQueries": [
+      {
+        "query": "楽天ポイント お得な貯め方",
+        "clicks": 0,
+        "impressions": 1
+      },
+      {
+        "query": "通販 セール 食品",
+        "clicks": 0,
+        "impressions": 1
+      }
+    ],
+    "topPages": [
+      {
+        "page": "/blog/rakuten-point-how-to-earn",
+        "clicks": 0,
+        "impressions": 1
+      },
+      {
+        "page": "/category/food",
+        "clicks": 0,
+        "impressions": 1
+      }
+    ]
+  }
+}
