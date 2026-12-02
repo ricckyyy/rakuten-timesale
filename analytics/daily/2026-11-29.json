@@ -1,0 +1,83 @@
+{
+  "date": "2026-11-29",
+  "fetchedAt": "2026-12-02T23:58:00.295Z",
+  "ga4": {
+    "sessions": 5,
+    "users": 5,
+    "pageviews": 5,
+    "topPages": [
+      {
+        "page": "/",
+        "pageviews": 5
+      }
+    ],
+    "sources": [
+      {
+        "channel": "Direct",
+        "sessions": 5
+      }
+    ],
+    "affiliateClicks": 0,
+    "affiliateClickPages": []
+  },
+  "gsc": {
+    "clicks": 0,
+    "impressions": 21,
+    "ctr": 0,
+    "position": 9.523809523809524,
+    "topQueries": [
+      {
+        "query": "びゅーてぃー 楽天",
+        "clicks": 0,
+        "impressions": 2
+      },
+      {
+        "query": "スキンケア セール",
+        "clicks": 0,
+        "impressions": 10
+      },
+      {
+        "query": "セール メイク",
+        "clicks": 0,
+        "impressions": 4
+      },
+      {
+        "query": "ヘアケア セール",
+        "clicks": 0,
+        "impressions": 1
+      },
+      {
+        "query": "メイク セール",
+        "clicks": 0,
+        "impressions": 1
+      },
+      {
+        "query": "楽天ポイント お得な貯め方",
+        "clicks": 0,
+        "impressions": 1
+      },
+      {
+        "query": "通販 セール 食品",
+        "clicks": 0,
+        "impressions": 1
+      }
+    ],
+    "topPages": [
+      {
+        "page": "/blog/rakuten-point-how-to-earn",
+        "clicks": 0,
+        "impressions": 1
+      },
+      {
+        "page": "/category/beauty",
+        "clicks": 0,
+        "impressions": 19
+      },
+      {
+        "page": "/category/food",
+        "clicks": 0,
+        "impressions": 1
+      }
+    ]
+  }
+}
