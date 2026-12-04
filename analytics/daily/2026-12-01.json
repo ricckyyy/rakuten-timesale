@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-01",
+  "fetchedAt": "2026-12-04T02:54:40.530Z",
+  "ga4": {
+    "sessions": 7,
+    "users": 6,
+    "pageviews": 12,
+    "topPages": [
+      {
+        "page": "/",
+        "pageviews": 8
+      },
+      {
+        "page": "/blog",
+        "pageviews": 2
+      },
+      {
+        "page": "/privacy",
+        "pageviews": 1
+      },
+      {
+        "page": "/terms",
+        "pageviews": 1
+      }
+    ],
+    "sources": [
+      {
+        "channel": "Direct",
+        "sessions": 7
+      }
+    ],
+    "affiliateClicks": 0,
+    "affiliateClickPages": []
+  },
+  "gsc": {
+    "clicks": 0,
+    "impressions": 12,
+    "ctr": 0,
+    "position": 11,
+    "topQueries": [
+      {
+        "query": "beauty 楽天",
+        "clicks": 0,
+        "impressions": 2
+      },
+      {
+        "query": "スキンケア セール",
+        "clicks": 0,
+        "impressions": 4
+      },
+      {
+        "query": "セール メイク",
+        "clicks": 0,
+        "impressions": 1
+      },
+      {
+        "query": "ビューティ 楽天",
+        "clicks": 0,
+        "impressions": 1
+      },
+      {
+        "query": "ビューティー 楽天",
+        "clicks": 0,
+        "impressions": 1
+      },
+      {
+        "query": "メイク セール",
+        "clicks": 0,
+        "impressions": 1
+      },
+      {
+        "query": "楽天ポイント お得な貯め方",
+        "clicks": 0,
+        "impressions": 1
+      },
+      {
+        "query": "通販 セール 食品",
+        "clicks": 0,
+        "impressions": 1
+      }
+    ],
+    "topPages": [
+      {
+        "page": "/blog/rakuten-point-how-to-earn",
+        "clicks": 0,
+        "impressions": 1
+      },
+      {
+        "page": "/category/beauty",
+        "clicks": 0,
+        "impressions": 10
+      },
+      {
+        "page": "/category/food",
+        "clicks": 0,
+        "impressions": 1
+      }
+    ]
+  }
+}
