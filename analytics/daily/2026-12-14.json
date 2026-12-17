@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-14",
+  "fetchedAt": "2026-12-17T08:08:11.492Z",
+  "ga4": {
+    "sessions": 4,
+    "users": 4,
+    "pageviews": 4,
+    "topPages": [
+      {
+        "page": "/",
+        "pageviews": 4
+      }
+    ],
+    "sources": [
+      {
+        "channel": "Direct",
+        "sessions": 4
+      }
+    ],
+    "affiliateClicks": 0,
+    "affiliateClickPages": []
+  },
+  "gsc": {
+    "clicks": 0,
+    "impressions": 8,
+    "ctr": 0,
+    "position": 7.625,
+    "topQueries": [
+      {
+        "query": "beauty 楽天",
+        "clicks": 0,
+        "impressions": 2
+      },
+      {
+        "query": "ビューティー 楽天",
+        "clicks": 0,
+        "impressions": 3
+      },
+      {
+        "query": "メイク セール",
+        "clicks": 0,
+        "impressions": 1
+      },
+      {
+        "query": "通販 セール 食品",
+        "clicks": 0,
+        "impressions": 2
+      }
+    ],
+    "topPages": [
+      {
+        "page": "/category/beauty",
+        "clicks": 0,
+        "impressions": 6
+      },
+      {
+        "page": "/category/food",
+        "clicks": 0,
+        "impressions": 2
+      }
+    ]
+  }
+}
