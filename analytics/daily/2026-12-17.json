@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-17",
+  "fetchedAt": "2026-12-20T07:41:26.673Z",
+  "ga4": {
+    "sessions": 5,
+    "users": 5,
+    "pageviews": 5,
+    "topPages": [
+      {
+        "page": "/",
+        "pageviews": 4
+      },
+      {
+        "page": "/category/food",
+        "pageviews": 1
+      }
+    ],
+    "sources": [
+      {
+        "channel": "Direct",
+        "sessions": 5
+      }
+    ],
+    "affiliateClicks": 0,
+    "affiliateClickPages": []
+  },
+  "gsc": {
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 7,
+    "topQueries": [
+      {
+        "query": "通販 セール 食品",
+        "clicks": 0,
+        "impressions": 1
+      }
+    ],
+    "topPages": [
+      {
+        "page": "/category/food",
+        "clicks": 0,
+        "impressions": 1
+      }
+    ]
+  }
+}
