@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-23",
+  "fetchedAt": "2026-12-26T08:15:37.758Z",
+  "ga4": {
+    "sessions": 1,
+    "users": 1,
+    "pageviews": 1,
+    "topPages": [
+      {
+        "page": "/",
+        "pageviews": 1
+      }
+    ],
+    "sources": [
+      {
+        "channel": "Direct",
+        "sessions": 1
+      }
+    ],
+    "affiliateClicks": 0,
+    "affiliateClickPages": []
+  },
+  "gsc": {
+    "clicks": 0,
+    "impressions": 6,
+    "ctr": 0,
+    "position": 21.333333333333332,
+    "topQueries": [
+      {
+        "query": "楽天 コスメ セール",
+        "clicks": 0,
+        "impressions": 1
+      },
+      {
+        "query": "楽天 化粧品 セール",
+        "clicks": 0,
+        "impressions": 1
+      },
+      {
+        "query": "楽天コスメセール",
+        "clicks": 0,
+        "impressions": 1
+      },
+      {
+        "query": "楽天化粧品セール",
+        "clicks": 0,
+        "impressions": 1
+      },
+      {
+        "query": "食品セール",
+        "clicks": 0,
+        "impressions": 1
+      }
+    ],
+    "topPages": [
+      {
+        "page": "/category/beauty",
+        "clicks": 0,
+        "impressions": 5
+      },
+      {
+        "page": "/category/food",
+        "clicks": 0,
+        "impressions": 1
+      }
+    ]
+  }
+}
