@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-26",
+  "fetchedAt": "2026-12-29T09:11:51.551Z",
+  "ga4": {
+    "sessions": 3,
+    "users": 3,
+    "pageviews": 7,
+    "topPages": [
+      {
+        "page": "/",
+        "pageviews": 6
+      },
+      {
+        "page": "/category/electronics",
+        "pageviews": 1
+      }
+    ],
+    "sources": [
+      {
+        "channel": "Direct",
+        "sessions": 2
+      },
+      {
+        "channel": "AI Assistant",
+        "sessions": 1
+      }
+    ],
+    "affiliateClicks": 1,
+    "affiliateClickPages": [
+      {
+        "page": "/category/electronics",
+        "clicks": 1
+      }
+    ]
+  },
+  "gsc": {
+    "clicks": 0,
+    "impressions": 5,
+    "ctr": 0,
+    "position": 8.2,
+    "topQueries": [],
+    "topPages": [
+      {
+        "page": "/category/beauty",
+        "clicks": 0,
+        "impressions": 5
+      }
+    ]
+  }
+}
