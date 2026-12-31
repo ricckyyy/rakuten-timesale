@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-28",
+  "fetchedAt": "2026-12-31T09:00:21.706Z",
+  "ga4": {
+    "sessions": 9,
+    "users": 9,
+    "pageviews": 9,
+    "topPages": [
+      {
+        "page": "/",
+        "pageviews": 9
+      }
+    ],
+    "sources": [
+      {
+        "channel": "Direct",
+        "sessions": 9
+      }
+    ],
+    "affiliateClicks": 0,
+    "affiliateClickPages": []
+  },
+  "gsc": {
+    "clicks": 0,
+    "impressions": 4,
+    "ctr": 0,
+    "position": 25.5,
+    "topQueries": [
+      {
+        "query": "楽天 ブックス セール",
+        "clicks": 0,
+        "impressions": 2
+      }
+    ],
+    "topPages": [
+      {
+        "page": "/category/beauty",
+        "clicks": 0,
+        "impressions": 2
+      },
+      {
+        "page": "/category/books",
+        "clicks": 0,
+        "impressions": 2
+      }
+    ]
+  }
+}
